@@ -22,7 +22,7 @@ For each log file, a YAML configuration file with credentials is required. Put t
 
 ## Custom function definition
 
-First Put your custom python function in `tasks.py` for the appropriate log file and inject a `TextStreamReader` object as an argument. Then mention it in `TASKS` list in `tasks_list.py` mapping the function to log tracking task name mentioned in the resource configuration file.
+First Put your custom python function in `tasks.py` for the appropriate log file and inject a `TextStreamReader` object as an argument. Then mention it in `TASKS` list in `tasks_list.py` by mapping the function to log tracking task name mentioned in the resource configuration file.
 
 #### Mapping the custom function for log
 ```python
